@@ -1,0 +1,177 @@
+body{
+    overflow-x: hidden;
+}
+
+
+
+/**********************IT FOOTER*********************/
+#it-footer{
+    background-color: rgb(22, 21, 20);
+    padding:30px;
+    text-align: center;
+    color:white;
+}
+
+
+/**************FIFTH SECTION**************/
+
+
+#fifth-section {
+    background-color: rgb(61, 58, 58);
+    color: white;
+    padding: 40px 0;
+    font-size: 14px;
+    }
+
+
+.footer-box h5 {
+    margin-bottom: 20px;
+     font-weight: bold;
+        }
+
+.footer-box ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.footer-box ul li {
+    margin-bottom: 10px;
+    }
+
+
+
+/***************FOURTH SECTION***********************/
+#fourth-section .container-fluid h3 {
+    position: relative;
+}
+
+#fourth-section .container-fluid h3::after {
+    content: "";
+    display: block;
+    position: absolute;
+    left: 0; 
+    bottom: -15px; 
+    width: 95%; 
+    height: 2px; 
+    background-color: rgba(128, 128, 128, 0.5); 
+   
+    }
+
+    #fourth-section .col-4 {
+        padding-left: 10px;
+        padding-right: 10px;
+        }
+        
+        #fourth-section .row {
+        margin-left: -10px;
+        margin-right: -10px;
+        }
+        
+        #fourth-section img {
+        width: 100%;
+        height: auto;
+        display: block;
+        }
+
+#fourth-section{
+    background: rgba(187, 185, 185, 0.548);
+}
+
+.how-now{
+    margin-top:-40px;
+}
+.simon-christen{
+    margin-top:-40px;
+}
+.walk-park{
+    margin-top:-40px;
+
+}
+
+/*****************ABOUT SECTION****************/
+#about-section{
+    background: rgba(187, 185, 185, 0.548);
+}
+#about-section .container-fluid h3 {
+    position: relative;
+
+   
+    }
+    
+    #about-section .container-fluid h3::after {
+    content: "";
+    display: block;
+    position: absolute;
+    left: 0; 
+    bottom: -15px; 
+    width: 95%; 
+    height: 2px; 
+    background-color: rgba(128, 128, 128, 0.5); 
+   
+    }
+
+.green-bike{
+    margin-top:-40px;
+}
+
+.salt-see{
+    margin-top:-40px;
+}
+
+.hills-photo{
+    margin-top:-40px;
+}
+.tree-falls{
+    margin-top:-40px;
+}
+
+
+
+
+
+/******************INTRO SECTION*****************/
+#intro-section{
+    background: rgba(187, 185, 185, 0.548);
+    align-items: center;
+    text-align: center;
+}
+
+
+/*******HEADER*********/
+header a{
+    color:black;
+    margin-left: 20px;
+    margin-top: 35px;
+}
+
+header a:hover{
+    color:black;
+}
+header a:visited{
+    color:black;
+}
+
+
+
+
+
+/**************HERO SECTION***************/
+
+
+
+#hero-section{
+    background-image: url(../imgs/hero.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+   
+    padding:60px 0 0 40px;
+    align-items: center;
+    text-align: left;
+    position: relative;
+    color:white;
+}
+
+
+
